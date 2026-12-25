@@ -1,37 +1,289 @@
 # Vraj Vyas | Portfolio
 
-Personal portfolio of Vraj Vyas, Junior Software Engineer at WiseDV India and full stack developer.
+Portfolio of Vraj Vyas, full stack software developer from Nadiad, Gujarat, and Junior Software Engineer at WiseDV India.
 
-**[View the live site](https://vrajvyasportfolio.vercel.app)** | [LinkedIn](https://www.linkedin.com/in/vraj-vyas-983249297) | [npm package](https://www.npmjs.com/package/multilingual-purejs-ocr)
+**[vrajvyasportfolio.vercel.app](https://vrajvyasportfolio.vercel.app)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/home-dark.webp">
-  <img src="./docs/home-light.webp" alt="Home page with name, role and main projects beside a chess set drawn with thousands of points">
+  <img src="./docs/home-light.webp" alt="Home page with name, role and main projects beside a chess set drawn with particles">
 </picture>
+
+## Contents
+
+- [Overview](#overview)
+- [Sections of the site](#sections-of-the-site)
+  - [Home](#home)
+  - [GitHub stars](#github-stars)
+  - [Chess Theory](#chess-theory)
+  - [AI Manga Reader](#ai-manga-reader)
+  - [multilingual-purejs-ocr](#multilingual-purejs-ocr)
+  - [PDF Manipulator](#pdf-manipulator)
+  - [Windows 11 in React](#windows-11-in-react)
+  - [AI Calories Tracker](#ai-calories-tracker)
+  - [More on GitHub](#more-on-github)
+  - [About me](#about-me)
+  - [Experience](#experience)
+  - [Skills](#skills)
+  - [Education](#education)
+  - [Contact](#contact)
+- [Mobile](#mobile)
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Getting started](#getting-started)
+- [Project structure](#project-structure)
+- [Updating the content](#updating-the-content)
+- [Deployment](#deployment)
+- [License](#license)
 
 ## Overview
 
-The site presents my work as a developer: the main projects with screenshots and technical details, open source activity, professional experience, skills and education. It is written in React and TypeScript, has no UI or 3D library, and is rendered to static HTML at build time.
+A single page that presents my main projects, open source work, professional experience, skills and education. It is written in React and TypeScript without a UI or 3D library. Every project has its own particle figure, drawn with WebGL, and the page is rendered to static HTML at build time.
 
-## Featured projects
+The pictures below follow the theme of your GitHub account, just as the site has a light and a dark theme.
 
 | Project | Description | Links | Stars |
 | --- | --- | --- | --- |
-| **Chess Theory** | Teaches chess openings, schedules reviews and analyses your own games | [Live](https://chesstheory.vercel.app) / [Code](https://github.com/VrajVyas11/ChessTheory) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=&color=555) |
-| **AI Manga Reader** | Translates manga pages and reads them aloud | [Live](https://ai-mangareader.vercel.app/) / [Code](https://github.com/AI-Manga-Readers/AI_Manga_Reader) | ![Stars](https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=&color=555) |
-| **multilingual-purejs-ocr** | npm package that reads text in images with Node.js, without Python | [npm](https://www.npmjs.com/package/multilingual-purejs-ocr) / [Code](https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=&color=555) |
-| **PDF Manipulator** | Nine PDF tools in one application, including a full annotator | [Live](https://pdf-manipulator-gdqt.onrender.com/) / [Code](https://github.com/VrajVyas11/PDF-Manipulator) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=&color=555) |
-| **Windows 11 in React** | A working desktop in the browser | [Live](https://react-windows-11.vercel.app/) / [Code](https://github.com/VrajVyas11/React_Windows_11) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=&color=555) |
-| **AI Calories Tracker** | Mobile app that estimates calories from a photo of a meal | [Code](https://github.com/VrajVyas11/AI_Calories_Tracker) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/AI_Calories_Tracker?style=flat-square&label=&color=555) |
+| [Chess Theory](#chess-theory) | Chess openings, spaced repetition and game review | [Live](https://chesstheory.vercel.app) / [Code](https://github.com/VrajVyas11/ChessTheory) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=stars&color=555) |
+| [AI Manga Reader](#ai-manga-reader) | Translates manga pages and reads them aloud | [Live](https://ai-mangareader.vercel.app/) / [Code](https://github.com/AI-Manga-Readers/AI_Manga_Reader) | ![Stars](https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=stars&color=555) |
+| [multilingual-purejs-ocr](#multilingual-purejs-ocr) | Text recognition for Node.js, without Python | [npm](https://www.npmjs.com/package/multilingual-purejs-ocr) / [Code](https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=stars&color=555) |
+| [PDF Manipulator](#pdf-manipulator) | Nine PDF tools in one web app | [Live](https://pdf-manipulator-gdqt.onrender.com/) / [Code](https://github.com/VrajVyas11/PDF-Manipulator) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=stars&color=555) |
+| [Windows 11 in React](#windows-11-in-react) | A working desktop in the browser | [Live](https://react-windows-11.vercel.app/) / [Code](https://github.com/VrajVyas11/React_Windows_11) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=stars&color=555) |
+| [AI Calories Tracker](#ai-calories-tracker) | Calories and nutrients from a photo of a meal | [Code](https://github.com/VrajVyas11/AI_Calories_Tracker) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/AI_Calories_Tracker?style=flat-square&label=stars&color=555) |
+
+## Sections of the site
+
+### Home
+
+Name, current role and the five main projects. The figure on the right starts as a laptop and changes into the figure of each project in turn. Pointing at a project in the list shows its figure, and the figure can be turned by dragging. The picture at the top of this page shows this section.
+
+### GitHub stars
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/stars-dark.webp">
+  <img src="./docs/stars-light.webp" alt="154 stars on GitHub, npm downloads and users of AI Manga Reader">
+</picture>
+
+One star for every star my repositories have received, and how they are divided between the projects. Pointing at a project highlights its share. Below are the download figures of the npm package and the usage of AI Manga Reader.
+
+### Chess Theory
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/chess-dark.webp">
+  <img src="./docs/chess-light.webp" alt="Chess Theory with a game review">
+</picture>
+
+A free app that teaches chess openings, helps you remember them and reviews your own games.
+
+- 74 openings, more than 19,000 lines in four levels and more than 4,000 puzzles from real games
+- Reviews games from Chess.com and Lichess, rates every move and explains it in plain words
+- Stockfish 19 runs in the browser as WebAssembly, so analysis needs no server
+- The FSRS algorithm decides when each move should be repeated
+- Works without an account and without a connection
+
+**Built with** React, TypeScript, Vite, Zustand, WebAssembly and Vitest.<br>
+**Links** [Live app](https://chesstheory.vercel.app) / [Source code](https://github.com/VrajVyas11/ChessTheory)
+
+The app on a phone:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/chess-phones-dark.webp">
+  <img src="./docs/chess-phones-light.webp" alt="Five screens of Chess Theory on a phone">
+</picture>
+
+The section ends with a position from Donald Byrne against Bobby Fischer, New York 1956. Visitors can look for the best move with the mouse, by touch or with the keyboard.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/chess-puzzle-dark.webp">
+  <img src="./docs/chess-puzzle-light.webp" alt="Playable chess position">
+</picture>
+
+### AI Manga Reader
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/manga-dark.webp">
+  <img src="./docs/manga-light.webp" alt="AI Manga Reader with a translated page">
+</picture>
+
+Read new manga chapters in your own language on the day they come out. The app finds the text on a page, translates it and places it over the original artwork. It can also read a page aloud.
+
+- 5,300 users in its first three weeks of analytics
+- Puts speech bubbles in reading order and joins split sentences before translation
+- Every line keeps its position, so the translation lands on the right bubble
+- Reading history, bookmarks and favourites in one library
+
+**Built with** Next.js, React, TypeScript, Tailwind CSS, TanStack Query and ONNX Runtime.<br>
+**Links** [Live app](https://ai-mangareader.vercel.app/) / [Source code](https://github.com/AI-Manga-Readers/AI_Manga_Reader)
+
+The app on a phone:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/manga-phones-dark.webp">
+  <img src="./docs/manga-phones-light.webp" alt="Five screens of AI Manga Reader on a phone">
+</picture>
+
+### multilingual-purejs-ocr
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/ocr-dark.webp">
+  <img src="./docs/ocr-light.webp" alt="multilingual-purejs-ocr with weekly downloads and a code example">
+</picture>
+
+An npm package that reads the text in an image. PaddleOCR is normally used from Python. This package runs its models in Node.js, so a JavaScript project can read an image after one install.
+
+```bash
+npm install multilingual-purejs-ocr
+```
+
+- More than 38,800 downloads since October 2025, with 1,524 in the busiest week
+- Five language models: English, Chinese, Japanese, Korean and one for languages in the Latin script
+- Groups lines into paragraphs, with a position and a confidence for each
+- Accepts custom ONNX models, thresholds and thread settings
+
+**Built with** Node.js, JavaScript, ONNX Runtime and OpenCV.<br>
+**Links** [npm](https://www.npmjs.com/package/multilingual-purejs-ocr) / [Source code](https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR)
+
+The section includes a demo that runs in the browser. Visitors can use the sample picture, write a word or upload a photo. The image never leaves their device.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/ocr-demo-dark.webp">
+  <img src="./docs/ocr-demo-light.webp" alt="OCR demo with a boarding pass and the recognised text">
+</picture>
+
+### PDF Manipulator
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-dark.webp">
+  <img src="./docs/pdf-light.webp" alt="PDF Manipulator with the annotator open">
+</picture>
+
+Nine PDF tools in one web app: annotate, edit, merge, split, compress, extract images, convert images to PDF, add pages and convert Word to PDF.
+
+- The annotator has highlights, ink, shapes, stamps, redaction, search and page thumbnails
+- Its code was split from one component of 2,845 lines into 27 modules
+- Packed in a Docker image, so every deployment behaves the same
+
+**Built with** Next.js, React, TypeScript, Tailwind CSS, Puppeteer and Docker.<br>
+**Links** [Live app](https://pdf-manipulator-gdqt.onrender.com/) / [Source code](https://github.com/VrajVyas11/PDF-Manipulator)
+
+The live app runs on a free server that sleeps when it is not used, so the first visit can take a minute.
+
+### Windows 11 in React
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/windows-dark.webp">
+  <img src="./docs/windows-light.webp" alt="Windows 11 in React with the Start menu open">
+</picture>
+
+The Windows 11 desktop rebuilt in React, with windows that can be dragged, stacked and closed.
+
+- Lock screen, Start menu, search, taskbar and a right-click menu
+- Eight apps on the desktop, among them VS Code, a terminal, a browser and a drawing board
+- Dragging is written from scratch without a library
+
+**Built with** React, JavaScript, Tailwind CSS, Framer Motion and Vite.<br>
+**Links** [Live app](https://react-windows-11.vercel.app/) / [Source code](https://github.com/VrajVyas11/React_Windows_11)
+
+### AI Calories Tracker
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/calories-dark.webp">
+  <img src="./docs/calories-light.webp" alt="AI Calories Tracker with five screens">
+</picture>
+
+A mobile app that turns a photo of a meal into calories, protein, carbohydrates and fat. It recognises the food, looks up each item in the USDA database and estimates the portion, which can be adjusted before the meal is saved.
+
+**Built with** Flutter, Dart and Supabase, for Android.<br>
+**Links** [Source code](https://github.com/VrajVyas11/AI_Calories_Tracker)
+
+### More on GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/more-dark.webp">
+  <img src="./docs/more-light.webp" alt="Six smaller projects from GitHub">
+</picture>
+
+Six smaller projects with pictures, and a button that lists the remaining repositories with their stars.
+
+### About me
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/about-dark.webp">
+  <img src="./docs/about-light.webp" alt="About me with a portrait drawn with particles">
+</picture>
+
+A short introduction, my location and languages, and links to the contact form and the resume. The portrait is drawn with particles as well.
+
+### Experience
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/experience-dark.webp">
+  <img src="./docs/experience-light.webp" alt="Experience at WiseDV India and CodeEwing">
+</picture>
+
+| Position | Company | Period |
+| --- | --- | --- |
+| Junior Software Engineer | WiseDV India | Since 20 April 2026 |
+| Intern | WiseDV India | 7 December 2025 to 20 April 2026 |
+| Software development intern | CodeEwing Pvt. Ltd., Vadodara | December 2023 to April 2024 |
+
+### Skills
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/skills-dark.webp">
+  <img src="./docs/skills-light.webp" alt="Skills in six groups">
+</picture>
+
+| Area | Technologies |
+| --- | --- |
+| Front end | React, Next.js, Tailwind CSS, Redux, Zustand, TanStack Query, Bootstrap, shadcn/ui |
+| Back end | Node.js, Express.js, .NET, Spring, Spring Boot, PHP, GraphQL |
+| Databases | MongoDB, PostgreSQL, MySQL, SQLite, MariaDB, Prisma, Redis, Supabase, Firebase, Appwrite |
+| Languages | JavaScript, TypeScript, HTML5, CSS3, Python, Java, C++, Dart |
+| Mobile | React Native, Flutter, Android, PWA |
+| Tools | Docker, Linux, Git, GitHub, GitHub Actions, Vite, Webpack, Postman, npm |
+
+### Education
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/education-dark.webp">
+  <img src="./docs/education-light.webp" alt="Education from school to the master degree">
+</picture>
+
+| Qualification | Institution | Period |
+| --- | --- | --- |
+| Master of Computer Applications | Maharaja Sayajirao University, Vadodara | 2024 to April 2026 |
+| Bachelor of Computer Applications | Dharmsinh Desai University, Nadiad | April 2024 |
+| Higher Secondary Certificate | Sharda Mandir Day School | May 2021 |
+| Secondary School Certificate | Sharda Mandir Day School | March 2019 |
+
+### Contact
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/contact-dark.webp">
+  <img src="./docs/contact-light.webp" alt="Contact details and form">
+</picture>
+
+A form that opens the visitor's email app or WhatsApp with the message filled in, so the site needs no server.
+
+- Email: [vyasvraj92@gmail.com](mailto:vyasvraj92@gmail.com)
+- LinkedIn: [vraj-vyas-983249297](https://www.linkedin.com/in/vraj-vyas-983249297)
+- GitHub: [VrajVyas11](https://github.com/VrajVyas11)
+
+## Mobile
+
+Every section has its own layout for small screens.
+
+![Home, AI Manga Reader, About me and Experience on a phone](./docs/mobile.webp)
 
 ## Features
 
-- **Particle figures.** A single WebGL 2 canvas draws an object for each project from up to 160,000 points and morphs between them. The shapes are generated in a Web Worker, so the page stays responsive while they load.
-- **OCR in the browser.** Visitors can write a word or upload an image and have it read on their own device by PaddleOCR models running in ONNX Runtime Web. The image is never uploaded.
-- **Playable chess position.** A puzzle from Byrne against Fischer, 1956, that works with mouse, touch and keyboard.
+- **Particle figures.** One WebGL 2 canvas draws every figure from up to 160,000 points and morphs between them. The shapes are generated in a Web Worker, so the page stays responsive.
+- **OCR in the browser.** PaddleOCR models run in ONNX Runtime Web inside a worker. They are downloaded only when a visitor starts the demo.
 - **Current statistics.** Downloads come from npm, stars and forks from GitHub. Saved figures are shown when a service is unavailable.
-- **Light and dark themes.** Project screenshots switch with the theme where the project supports both.
-- **Accessible and fast.** The content is readable without JavaScript, can be used with a keyboard and respects the reduced motion setting.
+- **Light and dark themes.** Light is the default. Screenshots of Chess Theory and AI Manga Reader change with the theme.
+- **Search and sharing.** Prerendered HTML, structured data, a sitemap and a preview image for social networks.
+- **Accessibility.** Keyboard support, descriptions for screen readers and support for the reduced motion setting. The content is readable without JavaScript.
 
 ## Tech stack
 
@@ -41,7 +293,8 @@ The site presents my work as a developer: the main projects with screenshots and
 | Styling | Plain CSS |
 | Graphics | WebGL 2, Web Workers |
 | Machine learning | ONNX Runtime Web, PaddleOCR models |
-| Build | Vite 7, static prerendering |
+| Chess | chess.js |
+| Build | Vite 7, static prerendering, ESLint |
 | Hosting | Vercel |
 
 ## Getting started
@@ -69,8 +322,9 @@ The site is then available at `http://localhost:5173`.
 ## Project structure
 
 ```text
-public/          Screenshots, OCR models and resume
-scripts/         Prerendering and data scripts
+docs/            Pictures for this README
+public/          Screenshots, OCR models, resume and robots.txt
+scripts/         Prerendering, sitemap and data scripts
 src/
   components/    Header, project gallery, download chart and chess puzzle
   data/          Projects, links and saved statistics
@@ -79,12 +333,21 @@ src/
   sections/      Sections of the page
 ```
 
-To update the content, start with [`src/data/projects.ts`](./src/data/projects.ts) for the projects and [`src/sections/About.tsx`](./src/sections/About.tsx) for experience, skills and education.
+## Updating the content
+
+| Content | File |
+| --- | --- |
+| Main projects | [`src/data/projects.ts`](./src/data/projects.ts) |
+| Smaller projects | [`src/sections/Code.tsx`](./src/sections/Code.tsx) |
+| About, experience, skills and education | [`src/sections/About.tsx`](./src/sections/About.tsx) |
+| Email and profile links | [`src/data/links.ts`](./src/data/links.ts) |
+| Resume | [`public/VrajVyasResume.pdf`](./public/VrajVyasResume.pdf) |
+| Title, description and structured data | [`index.html`](./index.html) |
+
+## Deployment
+
+The site is hosted on Vercel. Every push to `main` builds and publishes it.
 
 ## License
 
 Released under the MIT License.
-
-## Contact
-
-Vraj Vyas, [vyasvraj92@gmail.com](mailto:vyasvraj92@gmail.com)
