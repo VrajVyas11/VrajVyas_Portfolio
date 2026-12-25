@@ -33,7 +33,7 @@ export function About({ downloads }: { downloads: Downloads }) {
         <h2>About me</h2>
         <p className="statement">I take an idea all the way to an app that people open and use.</p>
         <p>
-          I am a full stack developer from Nadiad. By day I work on broadcast software at WiseDV India. My own projects are mostly React, Next.js and Node.js, and when one
+          I am Vraj Vyas, a full stack software developer from Nadiad. By day I work on broadcast software at WiseDV India. My own projects are mostly React, Next.js and Node.js, and when one
           needs something else, I learn it: Flutter for the calories tracker, WebAssembly for the chess engine, machine learning models for reading manga.
         </p>
         <p>All of it is open source, and my OCR package has {number(downloads.total)} downloads.</p>
@@ -43,7 +43,9 @@ export function About({ downloads }: { downloads: Downloads }) {
         </ul>
         <p className="actions"><a className="button" href="#contact">Get in touch</a><a className="button quiet" href={LINKS.resume} target="_blank" rel="noreferrer">Resume</a></p>
       </div>
-      <div className="stage" data-shape="portrait" role="img" aria-label="Portrait of Vraj Vyas, drawn with grains of sand" />
+      <div className="stage" data-shape="portrait" role="img" aria-label="Portrait of Vraj Vyas, drawn with grains of sand">
+        <noscript><img src="/vraj-vyas.jpg" width="960" height="960" alt="Portrait of Vraj Vyas, software developer" /></noscript>
+      </div>
     </section>
   );
 }

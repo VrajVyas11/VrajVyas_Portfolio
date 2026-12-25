@@ -183,7 +183,7 @@ html:not([data-theme='light']) .proud > a { background: var(--raised); box-shado
 .proud-manga dl { align-self: end; }
 .proud-manga dl div { flex-direction: row-reverse; align-items: center; gap: 6px; }
 .proud-manga dd { font-size: 1.15rem; }
-.proud-phones { position: absolute; left: 262px; top: 26px; display: flex; gap: 12px; transform: rotate(6deg); transition: transform 0.4s cubic-bezier(0.3, 0.8, 0.2, 1); }
+.proud-phones { position: absolute; left: 262px; top: 26px; display: flex; align-items: flex-start; gap: 12px; transform: rotate(6deg); transition: transform 0.4s cubic-bezier(0.3, 0.8, 0.2, 1); }
 .proud-phones img { width: 118px; max-width: none; height: auto; border-radius: 14px; box-shadow: 0 0 0 1px #2b303a, 0 20px 34px -12px rgb(0 0 0 / 0.7); }
 .proud-phones img + img { margin-top: -20px; }
 .proud-manga:hover .proud-phones { transform: rotate(3deg) translateY(-8px); }
@@ -311,6 +311,8 @@ figcaption strong { color: var(--text); margin-right: 6px; }
 /* About, skills, education */
 .about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4.6fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
 .about .stage { height: min(560px, 74svh); }
+.about p { text-wrap: pretty; }
+.about noscript img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .about p { margin-top: 14px; color: var(--soft); max-width: 40rem; }
 .about .statement { margin: 14px 0 20px; color: var(--text); font-size: clamp(1.4rem, 1.1rem + 1.1vw, 1.95rem); font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; text-wrap: balance; }
 .about ul { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 20px; }

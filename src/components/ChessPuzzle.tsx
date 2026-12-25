@@ -110,7 +110,7 @@ export default function ChessPuzzle() {
           const held = drag?.id === piece.id;
           const mine = piece.art[0] === 'b';
           return (
-            <img key={piece.id} src={art[`../assets/board/${piece.art}.webp`]} alt="" draggable={false}
+            <img key={piece.id} src={art[`../assets/board/${piece.art}.webp`]} alt="" loading="lazy" draggable={false}
               className={`piece ${held ? 'held' : ''} ${mine && !solved ? 'mine' : ''}`}
               style={{ transform: `translate(calc(${column * 100}% + ${held ? drag.x : 0}px), calc(${row * 100}% + ${held ? drag.y : 0}px))` }}
               onPointerDown={(e) => down(e, piece.id, piece.square, mine)} onPointerMove={move} onPointerUp={up} onPointerCancel={() => { start.current = null; setDrag(null); }} />
