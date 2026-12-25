@@ -58,7 +58,7 @@ export const PROJECTS: Project[] = [
       'It can also read a page aloud, and it keeps your history, bookmarks and favourites in a library.',
     ],
     facts: [['60', 'stars on GitHub'], ['38', 'forks'], ['5,300', 'users in its first three weeks of analytics']],
-    live: 'https://ai-mangareader.vercel.app/', source: 'https://github.com/AI-Manga-Readers/AI_Manga_Reader',
+    live: 'https://ai-mangareader.vercel.app/', source: 'https://github.com/AI-Manga-Readers/AI_Manga_Reader', hosting: 'I paused development in October 2025 because of copyright concerns about MangaDex, where the chapters come from. The app and its code are still online.',
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'TanStack Query', 'ONNX Runtime'],
     size: [1600, 728],
     views: [

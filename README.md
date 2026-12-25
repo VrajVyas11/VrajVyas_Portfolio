@@ -107,6 +107,8 @@ The section ends with a position from Donald Byrne against Bobby Fischer, New Yo
 
 Read new manga chapters in your own language on the day they come out. The app finds the text on a page, translates it and places it over the original artwork. It can also read a page aloud.
 
+I paused development in October 2025 because of copyright concerns about MangaDex, where the chapters come from. The app and its code are still online.
+
 - 5,300 users in its first three weeks of analytics
 - Puts speech bubbles in reading order and joins split sentences before translation
 - Every line keeps its position, so the translation lands on the right bubble
