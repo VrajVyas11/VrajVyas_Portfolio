@@ -1,0 +1,9 @@
+const image = await open(path);
+const boxes = await detect(image);
+
+for (const box of boxes) {
+  const strip = crop(image, box);
+  lines.push(await read(strip));
+}
+
+return group(lines);

@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# The old site. Its files are in the git history up to 8a44b19.
+/archive/
