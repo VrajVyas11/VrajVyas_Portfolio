@@ -2,8 +2,10 @@ import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } f
 import game from '../data/game.json';
 import dark from '../assets/board/dark.webp';
 import light from '../assets/board/light.webp';
+import pieces from '../assets/board/pieces.webp';
 
-const art = import.meta.glob<string>('../assets/board/??.webp', { eager: true, import: 'default' });
+/** The order of the pieces in the picture. */
+const ORDER = ['wP', 'wN', 'wB', 'wR', 'wQ', 'wK', 'bP', 'bN', 'bB', 'bR', 'bQ', 'bK'];
 const NAMES: Record<string, string> = { P: 'pawn', N: 'knight', B: 'bishop', R: 'rook', Q: 'queen', K: 'king' };
 const FILES = 'abcdefgh';
 // Seen from Black's side, because Black is the one to move.
@@ -18,7 +20,38 @@ const NOTES: Record<string, string> = {
   '41...Rc2#': 'Checkmate. Fischer was 13 years old.',
 };
 
+/** Loads the picture with all pieces at once, long before anyone reaches the board. A lost or stuck download is tried again. */
+function usePieces() {
+  const [state, setState] = useState<'' | 'waiting' | 'failed' | 'ready'>('');
+  const [round, setRound] = useState(0);
+  const [picture, setPicture] = useState('');
+  useEffect(() => {
+    let active = true, tries = 0;
+    const timers: number[] = [];
+    const attempt = () => {
+      if (!active) return;
+      const image = new Image(), number = tries++;
+      let over = false;
+      const next = (wait: number) => {
+        if (over || !active) return;
+        over = true;
+        if (tries < 5) timers.push(window.setTimeout(attempt, wait)); else setState('failed');
+      };
+      image.fetchPriority = 'high';
+      image.src = number || round ? `${pieces}?again=${round}-${number}` : pieces;
+      image.decode().then(() => { if (!active) return; active = false; timers.forEach(clearTimeout); setPicture(image.src); setState('ready'); }, () => next(1000 * tries));
+      // The slow one may still win, a second one just starts beside it.
+      timers.push(window.setTimeout(() => next(0), 12000));
+    };
+    setState('waiting');
+    attempt();
+    return () => { active = false; timers.forEach(clearTimeout); };
+  }, [round]);
+  return { state, picture, again: () => setRound((r) => r + 1) };
+}
+
 export default function ChessPuzzle() {
+  const { state: loading, picture, again } = usePieces();
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [message, setMessage] = useState('Donald Byrne against Bobby Fischer, New York 1956. Black to move. Find the move Fischer played.');
@@ -93,7 +126,7 @@ export default function ChessPuzzle() {
 
   return (
     <div className="chess">
-      <div className="board" ref={board} role="group" aria-label="Chess board, seen from Black's side">
+      <div className={`board ${loading}`} ref={board} role="group" aria-label="Chess board, seen from Black's side">
         {SQUARES.map((square, i) => {
           const isLight = (i % 8 + Math.floor(i / 8)) % 2 === 0;
           const piece = pieceAt(square);
@@ -101,7 +134,7 @@ export default function ChessPuzzle() {
             (frame.from === square || frame.to === square) && 'moved', hint && !solved && square === 'b6' && 'hint'].filter(Boolean).join(' ');
           return (
             <button key={square} type="button" className={`square ${states}`} onClick={() => press(square)} tabIndex={solved ? -1 : 0}
-              style={{ backgroundImage: `url(${isLight ? light : dark})`, backgroundPosition: `${(i % 8) * 14.3}% ${Math.floor(i / 8) * 14.3}%` }}
+              style={{ backgroundColor: isLight ? '#e4dece' : '#609087', backgroundImage: `url(${isLight ? light : dark})`, backgroundPosition: `${(i % 8) * 14.3}% ${Math.floor(i / 8) * 14.3}%` }}
               aria-label={`${square}, ${piece ? `${piece.art[0] === 'w' ? 'white' : 'black'} ${NAMES[piece.art[1]]}` : 'empty'}`} aria-pressed={picked === square} />
           );
         })}
@@ -110,12 +143,14 @@ export default function ChessPuzzle() {
           const held = drag?.id === piece.id;
           const mine = piece.art[0] === 'b';
           return (
-            <img key={piece.id} src={art[`../assets/board/${piece.art}.webp`]} alt="" loading="lazy" draggable={false}
+            <span key={piece.id} aria-hidden="true"
               className={`piece ${held ? 'held' : ''} ${mine && !solved ? 'mine' : ''}`}
-              style={{ transform: `translate(calc(${column * 100}% + ${held ? drag.x : 0}px), calc(${row * 100}% + ${held ? drag.y : 0}px))` }}
+              style={{ backgroundImage: picture ? `url(${picture})` : undefined, backgroundPosition: `${(ORDER.indexOf(piece.art) / 11) * 100}% 0`, transform: `translate(calc(${column * 100}% + ${held ? drag.x : 0}px), calc(${row * 100}% + ${held ? drag.y : 0}px))` }}
               onPointerDown={(e) => down(e, piece.id, piece.square, mine)} onPointerMove={move} onPointerUp={up} onPointerCancel={() => { start.current = null; setDrag(null); }} />
           );
         })}
+        {loading === 'waiting' && <p className="board-note late">Loading the pieces</p>}
+        {loading === 'failed' && <p className="board-note">The pieces did not load. <button type="button" onClick={again}>Try again</button></p>}
         {frame.label === '11...Na4' && <span className="brilliant" style={{ transform: `translate(${place('a4').column * 100}%, ${place('a4').row * 100}%)` }} aria-hidden="true"><b>!!</b></span>}
       </div>
       <div className="chess-side">

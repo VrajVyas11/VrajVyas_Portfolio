@@ -284,7 +284,11 @@ figcaption strong { color: var(--text); margin-right: 6px; }
 .square.wrong::after { background: rgb(214 69 65 / 0.6); }
 .square.reach::after { inset: 36%; border-radius: 50%; background: #0b0c0e; opacity: 0.5; }
 .square.take::after { inset: 5%; border-radius: 50%; border: 4px solid #0b0c0e; opacity: 0.5; }
-.piece { position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; padding: 0.4%; object-fit: contain; pointer-events: none; transition: transform 0.28s cubic-bezier(0.3, 0.7, 0.2, 1); }
+.piece { position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; padding: 0.4%; background: no-repeat 0 0 / 1200% 100% content-box; pointer-events: none; transition: transform 0.28s cubic-bezier(0.3, 0.7, 0.2, 1); }
+.board-note { position: absolute; z-index: 4; left: 50%; top: 50%; translate: -50% -50%; padding: 10px 16px; border-radius: 10px; background: #0b0c0e; color: #f2f3f5; white-space: nowrap; }
+.board-note.late { animation: late 0s 0.7s both; }
+.board-note button { padding: 0; border: 0; background: none; color: #6aa5ff; font: inherit; text-decoration: underline; cursor: pointer; }
+@keyframes late { from { visibility: hidden; } to { visibility: visible; } }
 .piece.mine { pointer-events: auto; cursor: grab; touch-action: none; }
 .piece.held { transition: none; z-index: 5; cursor: grabbing; }
 .brilliant { position: absolute; top: 0; left: 0; width: 12.5%; height: 12.5%; z-index: 4; pointer-events: none; }
