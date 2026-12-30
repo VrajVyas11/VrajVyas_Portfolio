@@ -2,7 +2,7 @@ import { inject } from '@vercel/analytics';
 
 /** Google Analytics, property "Vraj Vyas Portfolio". The number is public, every visitor's browser sees it. */
 const GOOGLE = 'G-T3NNM451T2';
-const SITE = 'vrajvyasportfolio.vercel.app';
+const SITE = 'vrajvyas.vercel.app';
 
 // The European Economic Area, the United Kingdom and Switzerland ask for consent before cookies are set, so none are set there.
 const ASK_FIRST = 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ');

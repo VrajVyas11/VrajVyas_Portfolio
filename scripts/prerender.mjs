@@ -17,7 +17,7 @@ writeFileSync(file, html
   .replace(styles[0], () => `<link rel="preload" href="${font}" as="font" type="font/woff2" crossorigin>\n    <link rel="preload" href="/assets/${pieces}" as="image" type="image/webp">\n    <style>${css}</style>`)
   .replace('<!--app-->', () => render()));
 // The sitemap carries the day of the build.
-const site = 'https://vrajvyasportfolio.vercel.app/';
+const site = 'https://vrajvyas.vercel.app/';
 writeFileSync(new URL('../dist/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>

@@ -2,7 +2,7 @@
 
 Portfolio of Vraj Vyas, full stack software developer from Nadiad, Gujarat, and Junior Software Engineer at WiseDV India.
 
-**[vrajvyasportfolio.vercel.app](https://vrajvyasportfolio.vercel.app)**
+**[vrajvyas.vercel.app](https://vrajvyas.vercel.app)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/home-dark.webp">
@@ -355,7 +355,7 @@ src/
 
 ## Deployment
 
-The site is hosted on Vercel. Every push to `main` builds and publishes it.
+The site is hosted on Vercel. Every push to `main` builds and publishes it. The former address, `vrajvyasportfolio.vercel.app`, forwards here permanently (see [`vercel.json`](./vercel.json)).
 
 ## License
 
