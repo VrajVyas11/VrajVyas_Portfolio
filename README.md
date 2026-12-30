@@ -330,4 +330,4 @@ Vercel builds and publishes every push to `main`. The former address, `vrajvyasp
 
 # License
 
-Released under the MIT License.
+Released under the [MIT License](LICENSE).
