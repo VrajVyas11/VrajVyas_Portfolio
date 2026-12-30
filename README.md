@@ -322,6 +322,7 @@ Then open [http://localhost:5173](http://localhost:5173).
 | Main projects and their order | [`src/data/projects.ts`](./src/data/projects.ts) |
 | Smaller projects | [`src/sections/Code.tsx`](./src/sections/Code.tsx) |
 | About, experience, skills and education | [`src/sections/About.tsx`](./src/sections/About.tsx) |
+| The page at `/about` | [`src/pages/AboutPage.tsx`](./src/pages/AboutPage.tsx) |
 | Email and profile links | [`src/data/links.ts`](./src/data/links.ts) |
 | Resume | [`public/VrajVyasResume.pdf`](./public/VrajVyasResume.pdf) |
 | Title and description for search engines | [`index.html`](./index.html) |

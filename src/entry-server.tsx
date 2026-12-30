@@ -1,5 +1,5 @@
 import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
-import App from './App';
+import Site from './Site';
 
-export const render = () => renderToString(<StrictMode><App /></StrictMode>);
+export const render = (path: string) => renderToString(<StrictMode><Site path={path} /></StrictMode>);

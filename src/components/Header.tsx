@@ -8,7 +8,8 @@ import { Picture } from './Showcase';
 const SECTIONS = [['about', 'About'], ['experience', 'Experience'], ['skills', 'Skills'], ['education', 'Education'], ['contact', 'Contact']];
 const useBrowserLayout = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
-export default function Header({ repos }: { repos: Repo[] }) {
+/** `away` is set on every page but the home page, where the project chapters are. */
+export default function Header({ repos, away = false }: { repos: Repo[]; away?: boolean }) {
   const [light, setLight] = useState(true);
   const [here, setHere] = useState('');
   const [open, setOpen] = useState<'' | 'projects' | 'all'>('');
@@ -45,12 +46,12 @@ export default function Header({ repos }: { repos: Repo[] }) {
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next ? '#f7f7f5' : '#0b0c0e');
     try { localStorage.setItem('look', next ? 'light' : 'dark'); } catch { /* storage is optional */ }
   };
-  const close = () => setOpen('');
+  const close = () => setOpen(''), home = away ? '/' : '';
   const preview = PROJECTS[shown], picture = preview.views[preview.id === 'calories' ? 1 : 0];
   return (
     <header className="bar" ref={bar}>
       <div className="bar-inner">
-        <a href="#top" className="mark island" onClick={close} aria-label="Vraj Vyas, back to the top"><Logo /><span>Vraj Vyas</span></a>
+        <a href={away ? '/' : '#top'} className="mark island" onClick={close} aria-label={away ? 'Vraj Vyas, home page' : 'Vraj Vyas, back to the top'}><Logo /><span>Vraj Vyas</span></a>
         <nav aria-label="Sections" className="bar-links island" ref={links}>
           {slide && <i className="slide" style={{ width: slide.width, transform: `translateX(${slide.left}px)` }} />}
           <button type="button" aria-expanded={open === 'projects'} aria-controls="projects-menu" className={inProjects ? 'here' : ''} onClick={() => { setShown(Math.max(0, PROJECTS.findIndex((p) => p.id === here))); setOpen(open === 'projects' ? '' : 'projects'); }}>
@@ -67,9 +68,9 @@ export default function Header({ repos }: { repos: Repo[] }) {
         <div className="panel" id="projects-menu" hidden={!open}>
           <ul>
             {PROJECTS.map((p, i) => (
-              <li key={p.id}><a href={`#${p.id}`} className={i === shown ? 'shown' : ''} onClick={close} onPointerEnter={() => setShown(i)} onFocus={() => setShown(i)}><strong>{p.name}</strong><span>{p.short}</span></a></li>
+              <li key={p.id}><a href={`${home}#${p.id}`} className={i === shown ? 'shown' : ''} onClick={close} onPointerEnter={() => setShown(i)} onFocus={() => setShown(i)}><strong>{p.name}</strong><span>{p.short}</span></a></li>
             ))}
-            <li><a href="#code" onClick={close}><strong>More on GitHub</strong><span>All other repositories</span></a></li>
+            <li><a href={`${home}#code`} onClick={close}><strong>More on GitHub</strong><span>All other repositories</span></a></li>
           </ul>
           {open === 'projects' && (
             <div className="panel-view" aria-hidden="true">

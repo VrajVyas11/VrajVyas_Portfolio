@@ -46,12 +46,13 @@ export default function Contact() {
   );
 }
 
-export function Footer() {
+/** `away` is set on every page but the home page, where the project chapters are. */
+export function Footer({ away = false }: { away?: boolean }) {
   return (
     <footer>
       <div className="wrap footer-grid">
         <div>
-          <a href="#top" className="mark"><Logo /><span>Vraj Vyas</span></a>
+          <a href={away ? '/' : '#top'} className="mark"><Logo /><span>Vraj Vyas</span></a>
           <p>Junior Software Engineer at WiseDV India.</p>
           <p className="aside">Visits are counted with Vercel and Google Analytics, without advertising.</p>
           <p className="footer-icons">
@@ -61,9 +62,9 @@ export function Footer() {
             <a className="icon" href={LINKS.whatsapp} aria-label="WhatsApp"><Brand name="WhatsApp" size={20} /></a>
           </p>
         </div>
-        <nav aria-label="Projects"><h2>Projects</h2>{PROJECTS.map((p) => <a key={p.id} href={`#${p.id}`}>{p.name}</a>)}</nav>
+        <nav aria-label="Projects"><h2>Projects</h2>{PROJECTS.map((p) => <a key={p.id} href={`${away ? '/' : ''}#${p.id}`}>{p.name}</a>)}</nav>
         <nav aria-label="This page"><h2>This page</h2><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
-        <nav aria-label="Elsewhere"><h2>Elsewhere</h2><a href={LINKS.resume} target="_blank" rel="noreferrer">Resume</a><a href={LINKS.github}>GitHub</a><a href="https://www.npmjs.com/package/multilingual-purejs-ocr">npm package</a><a href={LINKS.linkedin}>LinkedIn</a></nav>
+        <nav aria-label="Elsewhere"><h2>Elsewhere</h2>{away ? <a href="/">Home page</a> : <a href="/about">About Vraj Vyas</a>}<a href={LINKS.resume} target="_blank" rel="noreferrer">Resume</a><a href={LINKS.github}>GitHub</a><a href="https://www.npmjs.com/package/multilingual-purejs-ocr">npm package</a><a href={LINKS.linkedin}>LinkedIn</a></nav>
       </div>
     </footer>
   );
