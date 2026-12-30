@@ -16,7 +16,7 @@ export default function App() {
   const repos = useRepos(), downloads = useDownloads();
   return (
     <>
-      <a className="skip" href="#chess">Skip to the projects</a>
+      <a className="skip" href={`#${PROJECTS[0].id}`}>Skip to the projects</a>
       <Backdrop />
       <Header repos={repos} />
       <main>

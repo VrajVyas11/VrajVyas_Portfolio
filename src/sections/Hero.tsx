@@ -33,7 +33,7 @@ export default function Hero({ repos, downloads }: { repos: Repo[]; downloads: D
         <p className="role">Junior Software Engineer at <strong>WiseDV India</strong></p>
         <p className="hero-lead">At work I build software for TV channels and streaming platforms. In my own time I publish open source projects that other developers star, fork and install.</p>
         <div className="actions">
-          <a className="button" href="#chess">See my projects</a>
+          <a className="button" href={`#${LIST[0].id}`}>See my projects</a>
           <a className="button quiet" href="#contact">Get in touch</a>
           <a className="icon" href={LINKS.github} aria-label="GitHub"><Brand name="GitHub" size={21} /></a>
           <a className="icon" href={LINKS.linkedin} aria-label="LinkedIn"><Brand name="LinkedIn" size={20} /></a>

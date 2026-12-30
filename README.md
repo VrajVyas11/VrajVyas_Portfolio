@@ -15,12 +15,12 @@ Portfolio of Vraj Vyas, full stack software developer from Nadiad, Gujarat, and 
 - [Sections of the site](#sections-of-the-site)
   - [Home](#home)
   - [GitHub stars](#github-stars)
-  - [Chess Theory](#chess-theory)
-  - [AI Manga Reader](#ai-manga-reader)
-  - [multilingual-purejs-ocr](#multilingual-purejs-ocr)
   - [PDF Manipulator](#pdf-manipulator)
-  - [Windows 11 in React](#windows-11-in-react)
+  - [AI Manga Reader](#ai-manga-reader)
+  - [Chess Theory](#chess-theory)
+  - [multilingual-purejs-ocr](#multilingual-purejs-ocr)
   - [AI Calories Tracker](#ai-calories-tracker)
+  - [Windows 11 in React](#windows-11-in-react)
   - [More on GitHub](#more-on-github)
   - [About me](#about-me)
   - [Experience](#experience)
@@ -44,12 +44,12 @@ The pictures below follow the theme of your GitHub account, just as the site has
 
 | Project | Description | Links | Stars |
 | --- | --- | --- | --- |
-| [Chess Theory](#chess-theory) | Chess openings, spaced repetition and game review | [Live](https://chesstheory.vercel.app) / [Code](https://github.com/VrajVyas11/ChessTheory) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=stars&color=555) |
-| [AI Manga Reader](#ai-manga-reader) | Translates manga pages and reads them aloud | [Live](https://ai-mangareader.vercel.app/) / [Code](https://github.com/AI-Manga-Readers/AI_Manga_Reader) | ![Stars](https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=stars&color=555) |
-| [multilingual-purejs-ocr](#multilingual-purejs-ocr) | Text recognition for Node.js, without Python | [npm](https://www.npmjs.com/package/multilingual-purejs-ocr) / [Code](https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=stars&color=555) |
 | [PDF Manipulator](#pdf-manipulator) | Nine PDF tools that run in the browser | [Live](https://pdfmanipulator.vercel.app) / [Code](https://github.com/VrajVyas11/PDF-Manipulator) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=stars&color=555) |
-| [Windows 11 in React](#windows-11-in-react) | A working desktop in the browser | [Live](https://react-windows-11.vercel.app/) / [Code](https://github.com/VrajVyas11/React_Windows_11) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=stars&color=555) |
+| [AI Manga Reader](#ai-manga-reader) | Translates manga pages and reads them aloud | [Live](https://ai-mangareader.vercel.app/) / [Code](https://github.com/AI-Manga-Readers/AI_Manga_Reader) | ![Stars](https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=stars&color=555) |
+| [Chess Theory](#chess-theory) | Chess openings, spaced repetition and game review | [Live](https://chesstheory.vercel.app) / [Code](https://github.com/VrajVyas11/ChessTheory) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=stars&color=555) |
+| [multilingual-purejs-ocr](#multilingual-purejs-ocr) | Text recognition for Node.js, without Python | [npm](https://www.npmjs.com/package/multilingual-purejs-ocr) / [Code](https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=stars&color=555) |
 | [AI Calories Tracker](#ai-calories-tracker) | Calories and nutrients from a photo of a meal | [Code](https://github.com/VrajVyas11/AI_Calories_Tracker) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/AI_Calories_Tracker?style=flat-square&label=stars&color=555) |
+| [Windows 11 in React](#windows-11-in-react) | A working desktop in the browser | [Live](https://react-windows-11.vercel.app/) / [Code](https://github.com/VrajVyas11/React_Windows_11) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=stars&color=555) |
 
 ## Sections of the site
 
@@ -65,6 +65,56 @@ Name, current role and the five main projects. The figure on the right starts as
 </picture>
 
 One star for every star my repositories have received, and how they are divided between the projects. Pointing at a project highlights its share. Below are the download figures of the npm package and the usage of AI Manga Reader.
+
+### PDF Manipulator
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-dark.webp">
+  <img src="./docs/pdf-light.webp" alt="PDF Manipulator with a headline being changed in the editor">
+</picture>
+
+Nine PDF tools in one web app: edit, annotate, merge, split, compress, add pages, extract images, convert images to PDF and convert Word to PDF. The app was rebuilt in December 2026 and now runs completely in the browser, so files are never uploaded.
+
+- The editor changes the real text of a PDF, with an engine of about 4,900 lines written for it
+- Signatures, pictures, links, find and replace, and pages that can be moved, turned or removed
+- The annotator has highlights, shapes, comments and redaction that takes the text out of the file
+- The Word converter keeps tables, footnotes and page numbers, and the text stays selectable
+
+**Built with** Next.js, React, JavaScript, Tailwind CSS, PDFium as WebAssembly, PDF.js and pdf-lib.<br>
+**Links** [Live app](https://pdfmanipulator.vercel.app) / [Source code](https://github.com/VrajVyas11/PDF-Manipulator)
+
+The app on a phone:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-phones-dark.webp">
+  <img src="./docs/pdf-phones-light.webp" alt="Five screens of PDF Manipulator on a phone">
+</picture>
+
+### AI Manga Reader
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/manga-dark.webp">
+  <img src="./docs/manga-light.webp" alt="AI Manga Reader with a translated page">
+</picture>
+
+Read new manga chapters in your own language on the day they come out. The app finds the text on a page, translates it and places it over the original artwork. It can also read a page aloud.
+
+I paused development in October 2025 because of copyright concerns about MangaDex, where the chapters come from. The app and its code are still online.
+
+- 5,300 users in its first three weeks of analytics
+- Puts speech bubbles in reading order and joins split sentences before translation
+- Every line keeps its position, so the translation lands on the right bubble
+- Reading history, bookmarks and favourites in one library
+
+**Built with** Next.js, React, TypeScript, Tailwind CSS, TanStack Query and ONNX Runtime.<br>
+**Links** [Live app](https://ai-mangareader.vercel.app/) / [Source code](https://github.com/AI-Manga-Readers/AI_Manga_Reader)
+
+The app on a phone:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/manga-phones-dark.webp">
+  <img src="./docs/manga-phones-light.webp" alt="Five screens of AI Manga Reader on a phone">
+</picture>
 
 ### Chess Theory
 
@@ -98,32 +148,6 @@ The section ends with a position from Donald Byrne against Bobby Fischer, New Yo
   <img src="./docs/chess-puzzle-light.webp" alt="Playable chess position">
 </picture>
 
-### AI Manga Reader
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/manga-dark.webp">
-  <img src="./docs/manga-light.webp" alt="AI Manga Reader with a translated page">
-</picture>
-
-Read new manga chapters in your own language on the day they come out. The app finds the text on a page, translates it and places it over the original artwork. It can also read a page aloud.
-
-I paused development in October 2025 because of copyright concerns about MangaDex, where the chapters come from. The app and its code are still online.
-
-- 5,300 users in its first three weeks of analytics
-- Puts speech bubbles in reading order and joins split sentences before translation
-- Every line keeps its position, so the translation lands on the right bubble
-- Reading history, bookmarks and favourites in one library
-
-**Built with** Next.js, React, TypeScript, Tailwind CSS, TanStack Query and ONNX Runtime.<br>
-**Links** [Live app](https://ai-mangareader.vercel.app/) / [Source code](https://github.com/AI-Manga-Readers/AI_Manga_Reader)
-
-The app on a phone:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/manga-phones-dark.webp">
-  <img src="./docs/manga-phones-light.webp" alt="Five screens of AI Manga Reader on a phone">
-</picture>
-
 ### multilingual-purejs-ocr
 
 <picture>
@@ -137,7 +161,7 @@ An npm package that reads the text in an image. PaddleOCR is normally used from 
 npm install multilingual-purejs-ocr
 ```
 
-- More than 38,800 downloads since October 2025, with 1,524 in the busiest week
+- More than 39,900 downloads since October 2025, with 1,567 in the busiest week
 - Five language models: English, Chinese, Japanese, Korean and one for languages in the Latin script
 - Groups lines into paragraphs, with a position and a confidence for each
 - Accepts custom ONNX models, thresholds and thread settings
@@ -152,29 +176,17 @@ The section includes a demo that runs in the browser. Visitors can use the sampl
   <img src="./docs/ocr-demo-light.webp" alt="OCR demo with a boarding pass and the recognised text">
 </picture>
 
-### PDF Manipulator
+### AI Calories Tracker
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-dark.webp">
-  <img src="./docs/pdf-light.webp" alt="PDF Manipulator with a headline being changed in the editor">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/calories-dark.webp">
+  <img src="./docs/calories-light.webp" alt="AI Calories Tracker with five screens">
 </picture>
 
-Nine PDF tools in one web app: edit, annotate, merge, split, compress, add pages, extract images, convert images to PDF and convert Word to PDF. The app was rebuilt in December 2026 and now runs completely in the browser, so files are never uploaded.
+A mobile app that turns a photo of a meal into calories, protein, carbohydrates and fat. It recognises the food, looks up each item in the USDA database and estimates the portion, which can be adjusted before the meal is saved.
 
-- The editor changes the real text of a PDF, with an engine of about 4,900 lines written for it
-- Signatures, pictures, links, find and replace, and pages that can be moved, turned or removed
-- The annotator has highlights, shapes, comments and redaction that takes the text out of the file
-- The Word converter keeps tables, footnotes and page numbers, and the text stays selectable
-
-**Built with** Next.js, React, JavaScript, Tailwind CSS, PDFium as WebAssembly, PDF.js and pdf-lib.<br>
-**Links** [Live app](https://pdfmanipulator.vercel.app) / [Source code](https://github.com/VrajVyas11/PDF-Manipulator)
-
-The app on a phone:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-phones-dark.webp">
-  <img src="./docs/pdf-phones-light.webp" alt="Five screens of PDF Manipulator on a phone">
-</picture>
+**Built with** Flutter, Dart and Supabase, for Android.<br>
+**Links** [Source code](https://github.com/VrajVyas11/AI_Calories_Tracker)
 
 ### Windows 11 in React
 
@@ -191,18 +203,6 @@ The Windows 11 desktop rebuilt in React, with windows that can be dragged, stack
 
 **Built with** React, JavaScript, Tailwind CSS, Framer Motion and Vite.<br>
 **Links** [Live app](https://react-windows-11.vercel.app/) / [Source code](https://github.com/VrajVyas11/React_Windows_11)
-
-### AI Calories Tracker
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/calories-dark.webp">
-  <img src="./docs/calories-light.webp" alt="AI Calories Tracker with five screens">
-</picture>
-
-A mobile app that turns a photo of a meal into calories, protein, carbohydrates and fat. It recognises the food, looks up each item in the USDA database and estimates the portion, which can be adjusted before the meal is saved.
-
-**Built with** Flutter, Dart and Supabase, for Android.<br>
-**Links** [Source code](https://github.com/VrajVyas11/AI_Calories_Tracker)
 
 ### More on GitHub
 
