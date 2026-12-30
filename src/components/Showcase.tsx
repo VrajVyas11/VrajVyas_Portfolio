@@ -6,6 +6,8 @@ import { Line } from './Icon';
 export function Picture({ view, size, thumb }: { view: View; size: [number, number]; thumb?: boolean }) {
   const [width, height] = size, common = { width, height, alt: thumb ? '' : view.alt, loading: 'lazy' as const };
   const file = (tag: string) => `/work/${thumb ? 'small/' : ''}${view.src}${tag}.webp`;
+  // People who asked their device for less motion get the still picture.
+  if (view.moving && !thumb) return <picture><source media="(prefers-reduced-motion: reduce)" srcSet={file('')} /><img src={file('-moving')} {...common} /></picture>;
   if (!view.light) return <img src={file('')} {...common} />;
   return <><img className="on-dark" src={file('-dark')} {...common} /><img className="on-light" src={file('-light')} {...common} /></>;
 }

@@ -31,7 +31,7 @@ export default function Chapter({ project: p, repo, downloads, flip, children }:
       {p.id === 'calories'
         ? <Phones size={p.size} views={p.views} framed />
         : p.id === 'ocr' ? <Package downloads={downloads} />
-        : <Showcase name={p.name} views={p.views} size={p.size} layout={p.id === 'chess' ? 'side' : 'top'} />}
+        : <Showcase name={p.name} views={p.views} size={p.size} layout={p.id === 'chess' || p.id === 'pdf' ? 'side' : 'top'} />}
       {p.phones && <Phones {...p.phones} />}
       {p.notes.length > 0 && <div className="notes">{p.notes.map(([title, text]) => <div key={title}><h3>{title}</h3><p>{text}</p></div>)}</div>}
       <Tech names={p.tech} />

@@ -53,6 +53,7 @@ export function Footer() {
         <div>
           <a href="#top" className="mark"><Logo /><span>Vraj Vyas</span></a>
           <p>Junior Software Engineer at WiseDV India.</p>
+          <p className="aside">Visits are counted with Vercel and Google Analytics, without advertising.</p>
           <p className="footer-icons">
             <a className="icon" href={LINKS.github} aria-label="GitHub"><Brand name="GitHub" size={20} /></a>
             <a className="icon" href={LINKS.linkedin} aria-label="LinkedIn"><Brand name="LinkedIn" size={19} /></a>

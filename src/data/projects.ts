@@ -1,6 +1,12 @@
 import type { ShapeName } from '../scene/looks';
 
-export interface View { src: string; name: string; text: string; alt: string; light?: boolean }
+export interface View {
+  src: string; name: string; text: string; alt: string;
+  /** There is a picture for each theme. */
+  light?: boolean;
+  /** There is a moving picture as well. */
+  moving?: boolean;
+}
 export interface Project {
   id: string; name: string; shape: ShapeName; repo: string;
   /** One line for the list in the first screen and the menu. */
@@ -99,31 +105,38 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: 'pdf', name: 'PDF Manipulator', shape: 'stack', repo: 'PDF-Manipulator', short: 'Nine PDF tools in one app',
-    lead: 'Nine PDF tools in one web app, from merging files to a full annotator.',
+    id: 'pdf', name: 'PDF Manipulator', shape: 'stack', repo: 'PDF-Manipulator', short: 'Edits PDFs in the browser',
+    lead: 'Edit, sign, merge and convert PDFs in the browser, without uploading them.',
     text: [
-      'Edit, annotate, merge, split, compress and convert documents without installing anything.',
-      'I have worked on it since October 2024. The annotator alone has highlights, ink, shapes, stamps, redaction, search and page thumbnails.',
+      'Click a line in a PDF and retype it. The editor reuses the font inside the file, and it can move pictures, rearrange pages and add a signature.',
+      'I rebuilt the whole app in December 2026. All nine tools now run on the visitor’s own device, without an account or a watermark.',
     ],
-    facts: [['9', 'tools'], ['21', 'stars on GitHub'], ['190+', 'commits']],
-    live: 'https://pdf-manipulator-gdqt.onrender.com/', source: 'https://github.com/VrajVyas11/PDF-Manipulator', hosting: 'The free server sleeps when nobody uses it, so the first visit can take a minute.',
-    tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Puppeteer', 'Docker'],
-    size: [1530, 827],
+    facts: [['9', 'tools'], ['0', 'files uploaded'], ['21', 'stars on GitHub']],
+    live: 'https://pdfmanipulator.vercel.app', source: 'https://github.com/VrajVyas11/PDF-Manipulator',
+    tech: ['Next.js', 'React', 'JavaScript', 'Tailwind CSS', 'WebAssembly', 'PDFium', 'PDF.js', 'pdf-lib'],
+    size: [1600, 889],
     views: [
-      { src: 'pdf-annotate', name: 'Annotate', text: 'Highlights, ink, shapes, stamps and redaction, with thumbnails and search.', alt: 'The annotator with a newsletter open and handwriting on the page' },
-      { src: 'pdf-edit', name: 'Edit', text: 'Change the text of an existing PDF in a full editor.', alt: 'A paper with an edited title in the PDF editor' },
-      { src: 'pdf-merge', name: 'Merge', text: 'Combine several files and arrange the pages before saving.', alt: 'Pages of two files side by side, ready to merge' },
-      { src: 'pdf-split', name: 'Split', text: 'Enter page numbers and get those pages as a new file.', alt: 'Page numbers entered above the page previews' },
-      { src: 'pdf-compress', name: 'Compress', text: 'Choose a quality and compare the sizes before downloading.', alt: 'A quality slider with the original and compressed size' },
-      { src: 'pdf-extract', name: 'Extract images', text: 'Save every image inside a PDF as a separate file.', alt: 'Three images taken out of a PDF' },
-      { src: 'pdf-images', name: 'Images to PDF', text: 'Turn photos and scans into one document.', alt: 'An image converted to a PDF' },
-      { src: 'pdf-add', name: 'Add pages', text: 'Write a new page in an editor and insert it anywhere.', alt: 'The page editor with formatting tools' },
-      { src: 'pdf-word', name: 'Word to PDF', text: 'Convert .doc and .docx files.', alt: 'A Word file converted to PDF' },
+      { src: 'pdf-edit', moving: true, name: 'Edit text', text: 'Click a headline or a price and type a new one. The rest of the page stays as it was.', alt: 'A new headline and a new price being typed into a PDF' },
+      { src: 'pdf-sign', name: 'Sign', text: 'Draw a signature, type your name in one of three handwritings or use a picture.', alt: 'A typed signature in three handwritings' },
+      { src: 'pdf-annotate', name: 'Annotate', text: 'Highlights, shapes, arrows and comments. Redact takes private text out of the file.', alt: 'A report with highlights, a circle around two bars and an arrow' },
+      { src: 'pdf-merge', name: 'Merge', text: 'Drag single pages or whole files into order. A coloured dot shows where each page came from.', alt: 'The pages of two files, ready to become one PDF' },
+      { src: 'pdf-split', name: 'Split', text: 'Click the pages or type them, and save one file, one per range or one per page.', alt: 'A PDF split into two page ranges' },
+      { src: 'pdf-compress', name: 'Compress', text: 'Several files at once, with the size before and after. The result is never larger than the original.', alt: 'Two PDFs with their size before and after' },
+      { src: 'pdf-add', name: 'Add pages', text: 'Write a page with headings, lists and pictures, or insert blank pages and other PDFs.', alt: 'A new page being written in the editor' },
+      { src: 'pdf-extract', name: 'Extract images', text: 'Saves photos at their original size, and finds charts that are made of lines.', alt: 'Four pictures found in a PDF' },
+      { src: 'pdf-word', name: 'Word to PDF', text: 'Keeps tables, footnotes and page numbers, and the words can still be selected.', alt: 'A Word document converted to a PDF' },
     ],
+    phones: { size: [585, 1200], views: [
+      { src: 'pdf-m-home', name: 'Home', text: 'Every tool, one tap away.', alt: 'The home page on a phone' },
+      { src: 'pdf-m-edit', name: 'Editor', text: 'Tap anything to change it.', alt: 'A report open in the editor on a phone' },
+      { src: 'pdf-m-annotate', name: 'Annotator', text: 'Mark up with a finger.', alt: 'The annotator on a phone' },
+      { src: 'pdf-m-merge', name: 'Merge', text: 'Hold a page to drag it.', alt: 'Pages of two files on a phone' },
+      { src: 'pdf-m-compress', name: 'Compress', text: 'Three levels, one fine setting.', alt: 'The quality settings on a phone' },
+    ] },
     notes: [
-      ['27 modules from one file', 'The annotator had grown into a component of 2,845 lines. I split it into 27 smaller modules that can be changed one at a time.'],
-      ['Browser and server', 'Merging and splitting use pdf-lib and PDF.js. Word conversion, editing and image extraction run on the server.'],
-      ['Runs anywhere', 'Everything the converters need is packed in a Docker image, so every deployment behaves the same.'],
+      ['My own editing engine', 'About 4,900 lines of code read a page, change its text and write it back. What you delete is left out of the saved file, not only hidden.'],
+      ['Word without Word', 'I wrote the converter as well. It lays out tables, columns, headers and footnotes in the browser, and the text stays real text.'],
+      ['No server any more', 'The old version sent files to a server for editing and conversion. Now PDFium runs as WebAssembly in a worker, so they stay on the device.'],
     ],
   },
   {

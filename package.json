@@ -15,6 +15,7 @@
     "repos": "node scripts/fetch-repos.mjs"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "chess.js": "^1.4.0",
     "onnxruntime-web": "^1.22.0",
     "react": "^19.1.0",

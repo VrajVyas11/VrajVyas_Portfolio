@@ -47,7 +47,7 @@ The pictures below follow the theme of your GitHub account, just as the site has
 | [Chess Theory](#chess-theory) | Chess openings, spaced repetition and game review | [Live](https://chesstheory.vercel.app) / [Code](https://github.com/VrajVyas11/ChessTheory) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/ChessTheory?style=flat-square&label=stars&color=555) |
 | [AI Manga Reader](#ai-manga-reader) | Translates manga pages and reads them aloud | [Live](https://ai-mangareader.vercel.app/) / [Code](https://github.com/AI-Manga-Readers/AI_Manga_Reader) | ![Stars](https://img.shields.io/github/stars/AI-Manga-Readers/AI_Manga_Reader?style=flat-square&label=stars&color=555) |
 | [multilingual-purejs-ocr](#multilingual-purejs-ocr) | Text recognition for Node.js, without Python | [npm](https://www.npmjs.com/package/multilingual-purejs-ocr) / [Code](https://github.com/VrajVyas11/Multilingual_PureJS_Based_OCR) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/Multilingual_PureJS_Based_OCR?style=flat-square&label=stars&color=555) |
-| [PDF Manipulator](#pdf-manipulator) | Nine PDF tools in one web app | [Live](https://pdf-manipulator-gdqt.onrender.com/) / [Code](https://github.com/VrajVyas11/PDF-Manipulator) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=stars&color=555) |
+| [PDF Manipulator](#pdf-manipulator) | Nine PDF tools that run in the browser | [Live](https://pdfmanipulator.vercel.app) / [Code](https://github.com/VrajVyas11/PDF-Manipulator) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/PDF-Manipulator?style=flat-square&label=stars&color=555) |
 | [Windows 11 in React](#windows-11-in-react) | A working desktop in the browser | [Live](https://react-windows-11.vercel.app/) / [Code](https://github.com/VrajVyas11/React_Windows_11) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/React_Windows_11?style=flat-square&label=stars&color=555) |
 | [AI Calories Tracker](#ai-calories-tracker) | Calories and nutrients from a photo of a meal | [Code](https://github.com/VrajVyas11/AI_Calories_Tracker) | ![Stars](https://img.shields.io/github/stars/VrajVyas11/AI_Calories_Tracker?style=flat-square&label=stars&color=555) |
 
@@ -156,19 +156,25 @@ The section includes a demo that runs in the browser. Visitors can use the sampl
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-dark.webp">
-  <img src="./docs/pdf-light.webp" alt="PDF Manipulator with the annotator open">
+  <img src="./docs/pdf-light.webp" alt="PDF Manipulator with a headline being changed in the editor">
 </picture>
 
-Nine PDF tools in one web app: annotate, edit, merge, split, compress, extract images, convert images to PDF, add pages and convert Word to PDF.
+Nine PDF tools in one web app: edit, annotate, merge, split, compress, add pages, extract images, convert images to PDF and convert Word to PDF. The app was rebuilt in December 2026 and now runs completely in the browser, so files are never uploaded.
 
-- The annotator has highlights, ink, shapes, stamps, redaction, search and page thumbnails
-- Its code was split from one component of 2,845 lines into 27 modules
-- Packed in a Docker image, so every deployment behaves the same
+- The editor changes the real text of a PDF, with an engine of about 4,900 lines written for it
+- Signatures, pictures, links, find and replace, and pages that can be moved, turned or removed
+- The annotator has highlights, shapes, comments and redaction that takes the text out of the file
+- The Word converter keeps tables, footnotes and page numbers, and the text stays selectable
 
-**Built with** Next.js, React, TypeScript, Tailwind CSS, Puppeteer and Docker.<br>
-**Links** [Live app](https://pdf-manipulator-gdqt.onrender.com/) / [Source code](https://github.com/VrajVyas11/PDF-Manipulator)
+**Built with** Next.js, React, JavaScript, Tailwind CSS, PDFium as WebAssembly, PDF.js and pdf-lib.<br>
+**Links** [Live app](https://pdfmanipulator.vercel.app) / [Source code](https://github.com/VrajVyas11/PDF-Manipulator)
 
-The live app runs on a free server that sleeps when it is not used, so the first visit can take a minute.
+The app on a phone:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/pdf-phones-dark.webp">
+  <img src="./docs/pdf-phones-light.webp" alt="Five screens of PDF Manipulator on a phone">
+</picture>
 
 ### Windows 11 in React
 
@@ -285,6 +291,7 @@ Every section has its own layout for small screens.
 - **Current statistics.** Downloads come from npm, stars and forks from GitHub. Saved figures are shown when a service is unavailable.
 - **Light and dark themes.** Light is the default. Screenshots of Chess Theory and AI Manga Reader change with the theme.
 - **Search and sharing.** Prerendered HTML, structured data, a sitemap and a preview image for social networks.
+- **Visitor numbers.** Vercel Web Analytics and Google Analytics count visits on the live site only. No advertising data is collected, and no cookies are set in the EEA, the United Kingdom and Switzerland.
 - **Accessibility.** Keyboard support, descriptions for screen readers and support for the reduced motion setting. The content is readable without JavaScript.
 
 ## Tech stack
@@ -330,7 +337,7 @@ scripts/         Prerendering, sitemap and data scripts
 src/
   components/    Header, project gallery, download chart and chess puzzle
   data/          Projects, links and saved statistics
-  lib/           OCR worker, GitHub and npm data
+  lib/           OCR worker, GitHub and npm data, visitor numbers
   scene/         WebGL renderer and particle shapes
   sections/      Sections of the page
 ```
